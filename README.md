@@ -1,5 +1,7 @@
 # Flex sensor robotic hand
 
+**[Launch live demo ↗](https://ravishankarjha1.github.io/Flex-Sensor-Robotic-Hand/)** — Move the five fingers and inspect the servo pulses and serial bytes.
+
 A wearable glove controls a 3D-printed hand. Curling a finger changes the reading from its flex sensor. An STM32F411 measures the bend and sends the readings to an 8051, which drives one servo per finger.
 
 ![The flex-sensor glove on the left and the 3D-printed robotic hand on the right](docs/images/hand-and-glove.jpg)
